@@ -1,5 +1,3 @@
-Sure! Here is the revised setup guide for "Friday" with your contact information and icons included:
-
 ### Setup Guide for Friday
 
 ---
